@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "6000uf1n",
+    "lat_lng": [
+      -0.6007,
+      99.9295
+    ],
+    "magnitude": 5,
+    "title": "M 5.0 - 21 km W of Pariaman, Indonesia",
+    "time_ut": 1796217468,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n"
+  },
+  {
+    "net": "us",
     "code": "6000ue2z",
     "lat_lng": [
       4.7979,
@@ -106,17 +118,5 @@
     "title": "M 4.5 - South Indian Ocean",
     "time_ut": 1793822766,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tw3n"
-  },
-  {
-    "net": "us",
-    "code": "7000tty7",
-    "lat_lng": [
-      13.3785,
-      91.6593
-    ],
-    "magnitude": 5.1,
-    "title": "M 5.1 - 218 km NNW of Bamboo Flat, India",
-    "time_ut": 1793263782,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tty7"
   }
 ]
