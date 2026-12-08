@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "6000uh2x",
+    "lat_lng": [
+      -2.7085,
+      68.659
+    ],
+    "magnitude": 4.7,
+    "title": "M 4.7 - Carlsberg Ridge",
+    "time_ut": 1796763076,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x"
+  },
+  {
+    "net": "us",
     "code": "6000uf1n",
     "lat_lng": [
       -0.6007,
@@ -106,17 +118,5 @@
     "title": "M 4.2 - 96 km W of Tuapejat, Indonesia",
     "time_ut": 1793961047,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twg8"
-  },
-  {
-    "net": "us",
-    "code": "7000tw3n",
-    "lat_lng": [
-      -1.4064,
-      88.0827
-    ],
-    "magnitude": 4.5,
-    "title": "M 4.5 - South Indian Ocean",
-    "time_ut": 1793822766,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tw3n"
   }
 ]
