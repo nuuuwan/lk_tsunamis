@@ -13,6 +13,18 @@
   },
   {
     "net": "us",
+    "code": "6000uh9n",
+    "lat_lng": [
+      -0.2176,
+      98.219
+    ],
+    "magnitude": 4.4,
+    "title": "M 4.4 - 98 km SSE of Teluk Dalam, Indonesia",
+    "time_ut": 1796274892,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9n"
+  },
+  {
+    "net": "us",
     "code": "6000uf1n",
     "lat_lng": [
       -0.6007,
@@ -106,17 +118,5 @@
     "title": "M 4.4 - 92 km W of Meulaboh, Indonesia",
     "time_ut": 1794034430,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twqr"
-  },
-  {
-    "net": "us",
-    "code": "7000twg8",
-    "lat_lng": [
-      -2.0748,
-      98.719
-    ],
-    "magnitude": 4.2,
-    "title": "M 4.2 - 96 km W of Tuapejat, Indonesia",
-    "time_ut": 1793961047,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twg8"
   }
 ]
