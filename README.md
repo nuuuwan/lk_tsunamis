@@ -1,7 +1,7 @@
 # lk_tsunamis
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--09_02:21:16-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_14:30:38-green)
 
 ## Earthquakes near Sri Lanka 🇱🇰
 
@@ -9,6 +9,7 @@
 
 | Date & Time | Magnitude | Location | Coordinates | Distance to LK |
 |------------:|----------:|----------|------------:|---------------:|
+| ⚪️ `2026-12-14 14:30:38` | 4.8 | [Carlsberg Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t) | [0.3862° N, 67.2315° E](https://www.google.com/maps?q=0.3862,67.2315) | 1,716 km |
 | ⚪️ `2026-12-09 02:21:16` | 4.7 | [Carlsberg Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x) | [2.7085° S, 68.6590° E](https://www.google.com/maps?q=-2.7085,68.659) | 1,786 km |
 | ⚪️ `2026-12-03 10:44:52` | 4.4 | [98 km SSE of Teluk Dalam, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9n) | [0.2176° S, 98.2190° E](https://www.google.com/maps?q=-0.2176,98.219) | 2,133 km |
 | 🟡 `2026-12-02 18:47:48` | 5.0 | [M 5.0 - 21 km W of Pariaman, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n) | [0.6007° S, 99.9295° E](https://www.google.com/maps?q=-0.6007,99.9295) | 2,324 km |
@@ -18,7 +19,6 @@
 | ⚪️ `2026-11-15 20:02:03` | 4.4 | [27 km SW of Minbu, Burma (Myanmar)](https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyeu) | [19.9786° N, 94.7157° E](https://www.google.com/maps?q=19.9786,94.7157) | 2,016 km |
 | 🟡 `2026-11-14 08:29:29` | 5.2 | [off the west coast of northern Sumatra](https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty6n) | [3.3040° N, 92.8261° E](https://www.google.com/maps?q=3.304,92.8261) | 1,427 km |
 | ⚪️ `2026-11-11 03:39:07` | 4.5 | [61 km ENE of Blangpidie, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000txf8) | [3.9179° N, 97.3590° E](https://www.google.com/maps?q=3.9179,97.359) | 1,886 km |
-| ⚪️ `2026-11-07 12:23:50` | 4.4 | [92 km W of Meulaboh, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000twqr) | [4.2919° N, 95.3048° E](https://www.google.com/maps?q=4.2919,95.3048) | 1,655 km |
 
 ### Most Severe Earthquakes
 
