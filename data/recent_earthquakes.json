@@ -13,6 +13,18 @@
   },
   {
     "net": "us",
+    "code": "6000uheb",
+    "lat_lng": [
+      5.105,
+      95.6929
+    ],
+    "magnitude": 4.5,
+    "title": "M 4.5 - 42 km SW of Sigli, Indonesia",
+    "time_ut": 1796871407,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb"
+  },
+  {
+    "net": "us",
     "code": "6000uh2x",
     "lat_lng": [
       -2.7085,
@@ -106,17 +118,5 @@
     "title": "M 5.2 - off the west coast of northern Sumatra",
     "time_ut": 1794625169,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty6n"
-  },
-  {
-    "net": "us",
-    "code": "7000txf8",
-    "lat_lng": [
-      3.9179,
-      97.359
-    ],
-    "magnitude": 4.5,
-    "title": "M 4.5 - 61 km ENE of Blangpidie, Indonesia",
-    "time_ut": 1794348547,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txf8"
   }
 ]
