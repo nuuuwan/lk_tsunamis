@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "7000u789",
+    "lat_lng": [
+      16.9002,
+      95.6609
+    ],
+    "magnitude": 4.6,
+    "title": "M 4.6 - 16 km S of Nyaungdon, Burma (Myanmar)",
+    "time_ut": 1797652835,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789"
+  },
+  {
+    "net": "us",
     "code": "7000u63t",
     "lat_lng": [
       0.3862,
@@ -106,17 +118,5 @@
     "title": "M 4.4 - 27 km SW of Minbu, Burma (Myanmar)",
     "time_ut": 1794753123,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyeu"
-  },
-  {
-    "net": "us",
-    "code": "7000ty6n",
-    "lat_lng": [
-      3.304,
-      92.8261
-    ],
-    "magnitude": 5.2,
-    "title": "M 5.2 - off the west coast of northern Sumatra",
-    "time_ut": 1794625169,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty6n"
   }
 ]
