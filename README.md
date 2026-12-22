@@ -1,7 +1,7 @@
 # lk_tsunamis
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--19_09:30:35-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_22:07:59-green)
 
 ## Earthquakes near Sri Lanka 🇱🇰
 
@@ -9,6 +9,7 @@
 
 | Date & Time | Magnitude | Location | Coordinates | Distance to LK |
 |------------:|----------:|----------|------------:|---------------:|
+| ⚪️ `2026-12-22 22:07:59` | 4.6 | [Carlsberg Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8) | [1.3491° S, 67.6018° E](https://www.google.com/maps?q=-1.3491,67.6018) | 1,785 km |
 | ⚪️ `2026-12-19 09:30:35` | 4.6 | [16 km S of Nyaungdon, Burma (Myanmar)](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789) | [16.9002° N, 95.6609° E](https://www.google.com/maps?q=16.9002,95.6609) | 1,901 km |
 | ⚪️ `2026-12-14 14:30:38` | 4.8 | [Carlsberg Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t) | [0.3862° N, 67.2315° E](https://www.google.com/maps?q=0.3862,67.2315) | 1,716 km |
 | ⚪️ `2026-12-10 08:26:47` | 4.5 | [42 km SW of Sigli, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb) | [5.1050° N, 95.6929° E](https://www.google.com/maps?q=5.105,95.6929) | 1,677 km |
@@ -18,7 +19,6 @@
 | ⚪️ `2026-11-28 14:00:38` | 4.5 | [154 km WSW of Banda Aceh, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue2z) | [4.7979° N, 94.1555° E](https://www.google.com/maps?q=4.7979,94.1555) | 1,518 km |
 | ⚪️ `2026-11-22 01:22:26` | 4.2 | [21 km SSE of Solok, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucnl) | [0.9875° S, 100.7174° E](https://www.google.com/maps?q=-0.9875,100.7174) | 2,421 km |
 | 🟡 `2026-11-19 07:04:52` | 5.2 | [141 km W of Teluk Dalam, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubxb) | [0.5231° N, 96.5298° E](https://www.google.com/maps?q=0.5231,96.5298) | 1,928 km |
-| ⚪️ `2026-11-15 20:02:03` | 4.4 | [27 km SW of Minbu, Burma (Myanmar)](https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyeu) | [19.9786° N, 94.7157° E](https://www.google.com/maps?q=19.9786,94.7157) | 2,016 km |
 
 ### Most Severe Earthquakes
 
