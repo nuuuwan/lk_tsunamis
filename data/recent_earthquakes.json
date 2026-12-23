@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "7000u863",
+    "lat_lng": [
+      1.6982,
+      99.1433
+    ],
+    "magnitude": 4.4,
+    "title": "M 4.4 - 38 km NNW of Padangsidempuan, Indonesia",
+    "time_ut": 1798045994,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u863"
+  },
+  {
+    "net": "us",
     "code": "7000u7x8",
     "lat_lng": [
       -1.3491,
@@ -106,17 +118,5 @@
     "title": "M 4.2 - 21 km SSE of Solok, Indonesia",
     "time_ut": 1795290746,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucnl"
-  },
-  {
-    "net": "us",
-    "code": "6000ubxb",
-    "lat_lng": [
-      0.5231,
-      96.5298
-    ],
-    "magnitude": 5.2,
-    "title": "M 5.2 - 141 km W of Teluk Dalam, Indonesia",
-    "time_ut": 1795052092,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubxb"
   }
 ]
