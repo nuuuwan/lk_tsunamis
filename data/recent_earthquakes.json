@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "7000u8bi",
+    "lat_lng": [
+      -2.1893,
+      98.8987
+    ],
+    "magnitude": 5.2,
+    "title": "M 5.2 - 78 km WSW of Tuapejat, Indonesia",
+    "time_ut": 1798122159,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi"
+  },
+  {
+    "net": "us",
     "code": "7000u863",
     "lat_lng": [
       1.6982,
@@ -106,17 +118,5 @@
     "title": "M 4.5 - 154 km WSW of Banda Aceh, Indonesia",
     "time_ut": 1795854638,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue2z"
-  },
-  {
-    "net": "us",
-    "code": "6000ucnl",
-    "lat_lng": [
-      -0.9875,
-      100.7174
-    ],
-    "magnitude": 4.2,
-    "title": "M 4.2 - 21 km SSE of Solok, Indonesia",
-    "time_ut": 1795290746,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucnl"
   }
 ]
