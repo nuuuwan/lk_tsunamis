@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "7000u8kr",
+    "lat_lng": [
+      -2.2964,
+      98.6835
+    ],
+    "magnitude": 4.5,
+    "title": "M 4.5 - 105 km WSW of Tuapejat, Indonesia",
+    "time_ut": 1798244722,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8kr"
+  },
+  {
+    "net": "us",
     "code": "7000u8bi",
     "lat_lng": [
       -2.1893,
@@ -106,17 +118,5 @@
     "title": "M 5.0 - 21 km W of Pariaman, Indonesia",
     "time_ut": 1796217468,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n"
-  },
-  {
-    "net": "us",
-    "code": "6000ue2z",
-    "lat_lng": [
-      4.7979,
-      94.1555
-    ],
-    "magnitude": 4.5,
-    "title": "M 4.5 - 154 km WSW of Banda Aceh, Indonesia",
-    "time_ut": 1795854638,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue2z"
   }
 ]

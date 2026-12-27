@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "7000u8kr",
+    "lat_lng": [
+      -2.2964,
+      98.6835
+    ],
+    "magnitude": 4.5,
+    "title": "M 4.5 - 105 km WSW of Tuapejat, Indonesia",
+    "time_ut": 1798244722,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8kr"
+  },
+  {
+    "net": "us",
     "code": "7000u8bi",
     "lat_lng": [
       -2.1893,
