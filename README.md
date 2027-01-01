@@ -1,7 +1,7 @@
 # lk_tsunamis
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_05:55:22-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_22:00:59-green)
 
 ## Earthquakes near Sri Lanka 🇱🇰
 
@@ -9,6 +9,7 @@
 
 | Date & Time | Magnitude | Location | Coordinates | Distance to LK |
 |------------:|----------:|----------|------------:|---------------:|
+| ⚪️ `2026-12-31 22:00:59` | 4.1 | [Carlsberg Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rm) | [2.7367° S, 67.6650° E](https://www.google.com/maps?q=-2.7367,67.665) | 1,872 km |
 | ⚪️ `2026-12-26 05:55:22` | 4.5 | [105 km WSW of Tuapejat, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8kr) | [2.2964° S, 98.6835° E](https://www.google.com/maps?q=-2.2964,98.6835) | 2,286 km |
 | 🟡 `2026-12-24 19:52:39` | 5.2 | [78 km WSW of Tuapejat, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi) | [2.1893° S, 98.8987° E](https://www.google.com/maps?q=-2.1893,98.8987) | 2,301 km |
 | ⚪️ `2026-12-23 22:43:14` | 4.4 | [38 km NNW of Padangsidempuan, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u863) | [1.6982° N, 99.1433° E](https://www.google.com/maps?q=1.6982,99.1433) | 2,147 km |
@@ -18,7 +19,6 @@
 | ⚪️ `2026-12-10 08:26:47` | 4.5 | [42 km SW of Sigli, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb) | [5.1050° N, 95.6929° E](https://www.google.com/maps?q=5.105,95.6929) | 1,677 km |
 | ⚪️ `2026-12-09 02:21:16` | 4.7 | [Carlsberg Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x) | [2.7085° S, 68.6590° E](https://www.google.com/maps?q=-2.7085,68.659) | 1,786 km |
 | ⚪️ `2026-12-03 10:44:52` | 4.4 | [98 km SSE of Teluk Dalam, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9n) | [0.2176° S, 98.2190° E](https://www.google.com/maps?q=-0.2176,98.219) | 2,133 km |
-| 🟡 `2026-12-02 18:47:48` | 5.0 | [M 5.0 - 21 km W of Pariaman, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n) | [0.6007° S, 99.9295° E](https://www.google.com/maps?q=-0.6007,99.9295) | 2,324 km |
 
 ### Most Severe Earthquakes
 

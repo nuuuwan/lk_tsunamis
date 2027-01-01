@@ -1,6 +1,18 @@
 [
   {
     "net": "us",
+    "code": "7000u9rm",
+    "lat_lng": [
+      -2.7367,
+      67.665
+    ],
+    "magnitude": 4.1,
+    "title": "M 4.1 - Carlsberg Ridge",
+    "time_ut": 1798734659,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rm"
+  },
+  {
+    "net": "us",
     "code": "7000u8kr",
     "lat_lng": [
       -2.2964,
@@ -106,17 +118,5 @@
     "title": "M 4.4 - 98 km SSE of Teluk Dalam, Indonesia",
     "time_ut": 1796274892,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9n"
-  },
-  {
-    "net": "us",
-    "code": "6000uf1n",
-    "lat_lng": [
-      -0.6007,
-      99.9295
-    ],
-    "magnitude": 5,
-    "title": "M 5.0 - 21 km W of Pariaman, Indonesia",
-    "time_ut": 1796217468,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n"
   }
 ]
